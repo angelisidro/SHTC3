@@ -26,8 +26,8 @@ El empaquetado DFN de 2 x 2 x 0,75 mm. Permite aplicaciones incluso en el espaci
 | VSS | GND / OV | 
 | SCL | Serial Clock | 
 | SDA | Serial Data | 
-![[img/ESP32_SHTC3_I2C.png|300]]
-![PINOUT](img/ESP32_SHTC3_I2C.png)
+
+![PINOUT](img/ESP32_SHTC3_I2C.png){width=400px}
 
 ### I2C ADDRESS
 

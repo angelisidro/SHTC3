@@ -17,3 +17,18 @@ El empaquetado DFN de 2 x 2 x 0,75 mm. Permite aplicaciones incluso en el espaci
 |-----------|-----------|
 | precisión de temperatura    | 0.2	°C | 
 | Tiempo de respuesta     | 5 seg | 
+
+### PinOut
+
+| PIN | FUNCIÓN |  
+|-----------|-----------|
+| VCC | 3.3V | 
+| VSS | GND / OV | 
+| SCL | Serial Clock | 
+| SDA | Serial Data | 
+
+
+| SHTC3 | Hex. Code | Bin. Code |  
+|-----------|-----------|-----------|
+| I2C Address | 0x70 | 0111 0000 |
+

@@ -1,5 +1,3 @@
-# SHTC3
-
 <p align="left">
   <img src="img/SHTC3.png" alt="PINOUT" width="400">
 </p>
@@ -41,3 +39,15 @@ El empaquetado DFN de 2 x 2 x 0,75 mm. Permite aplicaciones incluso en el espaci
 |-----------|-----------|-----------|
 | I2C Address | 0x70 | 0111 0000 |
 
+
+### Instalación de biblioteca 
+
+1. Abrir Arduino IDE
+2. En la pestaña ***Library Manager***
+3. Buscamos a la Biblioteca ***Adafruit SHTC3 Library*** by Adafruit
+4. Instalamos
+5. Listo..!!!
+
+<p align="left">
+  <img src="img/library.png" alt="PINOUT" width="400">
+</p>

@@ -1,13 +1,12 @@
 /*************************************************** 
-  This is an example for the SHTC3 Humidity & Temp Sensor
   Ejemplo para uso del sensor SHTC3 sensor de Temperatura y Humedad
   
-  Funciona perfectamente con el sensor compralo en:
-
+  Encuentralo en:
   ----> https://tienda.tettsa.gt/
 
   Este sensor funciona con el protocolo de comunicación I2C
 
+  Biblioteca desarrollada por Adafruit y adaptada por Angel Isidro
  ****************************************************/
 
 #include "Adafruit_SHTC3.h"
